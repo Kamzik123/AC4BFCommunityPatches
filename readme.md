@@ -111,6 +111,8 @@ copy in every module DLL, so anything one module records for another goes throug
 | OfflineSaveFix | Keeps an online related object out of save files, which tends to crash the game without an online connection. |
 | ModPackages | Loads mod content packages (PackageID 20 or higher, Automatic, Additive holders) from their `dlc_<ID>` folders, so mods can add files instead of editing shared ones. Adds the `OutfitDLCAddon` class, which appends outfit model mappings and items to the outfit page. |
 | FirstPerson | First person camera (F7): the camera sits between the eyes of the current pose, the player turns towards the view (turn speed can be overridden) and fights turn the view towards the target. The head, hair and hood (meshes skinned only to bones near the head) become shadow proxies, so they still cast shadows but don't block the view. The player is never culled by the occlusion test in first person (`NeverOccludePlayer` for outside of it too). |
+| Weapons | Infinite rope darts and throwing knives (blowpipe darts, bullets and smoke bombs optional). One-sword and machete fight styles for Edward's swords (L back to dual swords), the real machete fights with the light weapon set. Gives the officer smallswords and the rope dart once. |
+| Combat | Off until enabled in its panel. Lethal damage, more aggressive enemies, a parry window (a counter only works close to the hit), no normal block, no chain kills or slow motion, faster guard breaks and finishers, guards that block late combo hits. Every part has its own switch and applies live, presets included. |
 | CrashHandler | Writes a crash report (`CrashReport.log`) and shows a message box when the game crashes. On by default. |
 
 Developer tools, not needed for playing:
